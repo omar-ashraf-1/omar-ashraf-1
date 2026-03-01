@@ -1,10 +1,12 @@
 <h1>
-  <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> 
-  Hey! Nice to see you.
-  ![](https://github.com/halfrost/halfrost/blob/master/icons/header_1.png)
+  <img src="https://github.com/halfrost/halfrost/blob/master/icons/header_1.png"
 </h1>
 
 <p>
+  
+<img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/>
+Hey! Nice to see you.
+  
 Welcome to my page! </br> 
 I'm Omar Ashraf, 🎨 Graphic Designer & 🔐 Cyber Security Enthusiast from 
 <img src="https://cdn-icons-png.flaticon.com/512/197/197604.png" width="13"/> <b>Egypt</b>.  
